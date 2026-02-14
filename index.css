@@ -1,0 +1,82 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Center whole page */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffeef5; /* soft cute background */
+    font-family: Arial, sans-serif;
+}
+
+/* Main card */
+.mainbody {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+    padding: 40px;
+    border: 0.5px solid pink;
+    border-radius: 18px;
+    box-shadow: 0px 2px 35px rgb(255, 168, 183);
+    background: white;
+    text-align: center;
+}
+
+/* Image */
+.cat {
+    width: 150px;
+}
+
+/* Buttons container */
+.question {
+    position: relative;
+    display: flex;
+    gap: 20px;
+}
+
+/* Buttons styling */
+button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.yes {
+    background-color: #ff69b4;
+    color: white;
+    transition: transform 0.3s ease;
+}
+
+
+.no {
+    background-color: #ddd;
+    position: relative;
+    /* Smooth scaling */
+.yes, .no {
+    transition: transform 0.3s ease;
+}
+
+
+
+}
+@keyframes shakeUpDown {
+    0% { transform: translateY(0); }
+    25% { transform: translateY(-8px); }
+    50% { transform: translateY(0); }
+    75% { transform: translateY(8px); }
+    100% { transform: translateY(0); }
+}
+
+.shake {
+    animation: shakeUpDown 0.4s infinite;
+}
